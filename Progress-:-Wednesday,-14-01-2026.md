@@ -16,6 +16,9 @@ kept human-readable text (Status) only for display
 
 ### 3️⃣ **I made my cmdlet intentionally extensible using switches**
 
+
+
+
 You added switches like:
 -OnlyInactive
 -IncludeSummary
@@ -31,7 +34,7 @@ I separated machine-readable data from human-readable presentation, handled Powe
 
 ----------------------------------------------------------------------------------------------
 
-**Moving onto an Audit Framework that combines security and reporting**:
+## Moving onto an Audit Framework that combines **security** and **reporting**:
 
 That means:
 
@@ -41,13 +44,15 @@ That means:
 * -Consistent output model
 * -Unified reporting layer
 
-
 You’re now at the framework boundary.
 -----------------------------------------------------------------------------------------------
+
 <html>
 <body>
-<!--StartFragment--><h2 data-start="931" data-end="986">2️⃣ Combined roadmap (Security + Reporting together)</h2>
+<!--StartFragment--><h2 data-start="931" data-end="986">Combined roadmap (Security + Reporting together)</h2>
 <h3 data-start="988" data-end="1034">🔹 Phase 3A — Security checks (data layer)</h3>
+**Anything that queries AWS and evaluates risk = Security layer</p>**
+**<p> Presenting the results of those security checks in a consumable form = Reporting layer</p>**
 <p data-start="1036" data-end="1095">You will add <strong data-start="1049" data-end="1064">new cmdlets</strong>, each returning clean objects.</p>
 <p data-start="1097" data-end="1133"><strong data-start="1097" data-end="1133">Each cmdlet does ONE thing well.</strong></p>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
@@ -76,18 +81,32 @@ Get-RootAccountSecurity | Root MFA, keys, usage
 <html>
 <body>
 <!--StartFragment--><h3 data-start="1486" data-end="1534">🔹 Phase 3B — Reporting layer (presentation)</h3>
-<p data-start="1536" data-end="1582">Once data is reliable, reporting becomes easy.</p>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Report Type | Tool
--- | --
-Console | Default PowerShell formatting
-CSV | Export-Csv
-HTML | ConvertTo-Html
-Summary | Calculated from objects
+<p data-start="1536" data-end="1582">Once data is reliable, reporting becomes easy. The Security Check prints results — but printing does not make it reporting. <br>
+Examples of Reporting: 
+<img width="428" height="149" alt="image" src="https://github.com/user-attachments/assets/1b420a45-6895-484b-ba95-39a4c4edfb53" />
 
-</div></div>
 <p data-start="1762" data-end="1837"><strong data-start="1762" data-end="1776">Important:</strong><br data-start="1776" data-end="1779">
 Reports <strong data-start="1787" data-end="1806">consume objects</strong>, they do not re-run AWS logic.</p>
 <!--EndFragment-->
 </body>
 </html>
+
+<img width="844" height="344" alt="image" src="https://github.com/user-attachments/assets/a49bb55a-3fdc-4a57-96ce-4fb3750b287e" />
+
+***
+
+<img width="788" height="768" alt="image" src="https://github.com/user-attachments/assets/a1443858-2c30-4b8c-9cd2-3fe048843cb3" />
+
+-----------------
+
+## Limitations of the 2nd Feature "Get-InactiveIAMUsers" :
+
+Get-AccessKeyAgeReport can be used to detect security exposure risks, But IAM-Credential Report only identifies usage-related risks.
+
+
+<img width="789" height="704" alt="image" src="https://github.com/user-attachments/assets/36320571-3a0b-4fb3-b832-da480bdaa6e3" />
+
+
+***
+SOLUTION: Add the new feature "Get-AccessKeyAgeReport"
+
