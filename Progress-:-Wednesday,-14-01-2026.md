@@ -110,3 +110,5 @@ Get-AccessKeyAgeReport can be used to detect security exposure risks, But IAM-Cr
 ***
 SOLUTION: Add the new feature "Get-AccessKeyAgeReport"
 
+<img width="766" height="231" alt="image" src="https://github.com/user-attachments/assets/af5da020-7a56-4869-9850-51295e135b23" />
+
