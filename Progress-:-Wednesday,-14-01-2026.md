@@ -101,7 +101,7 @@ Reports <strong data-start="1787" data-end="1806">consume objects</strong>, they
 
 ## Limitations of the 2nd Feature "Get-InactiveIAMUsers" :
 
-Get-AccessKeyAgeReport can be used to detect security exposure risks, But IAM-Credential Report only identifies usage-related risks.
+Get-AccessKeyAgeReport can be used to detect security exposure risks, But IAM-Inactive Users Report only identifies usage-related risks.
 
 
 <img width="789" height="704" alt="image" src="https://github.com/user-attachments/assets/36320571-3a0b-4fb3-b832-da480bdaa6e3" />
