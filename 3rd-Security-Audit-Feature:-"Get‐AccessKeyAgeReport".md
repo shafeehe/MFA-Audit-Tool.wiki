@@ -1,4 +1,4 @@
-> Security question it answers:
+[text](url)> Security question it answers:
 
 _“Do any IAM access keys violate rotation best practices?”_
 
@@ -28,3 +28,6 @@ NEXT TO DO AFTER UPL 25/01/26(Sunday):
 - 4. Implement reporting function
 - 5. A overall security report maybe an HTML Report
 - 6. Package it into .nupkg and convert to an professionaly installable audit tool
+- 7. Explore the possiblities of expanding from audit to include small security actionS?
+
+
