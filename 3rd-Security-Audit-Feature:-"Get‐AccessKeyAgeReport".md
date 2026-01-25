@@ -7,9 +7,15 @@ This functionality **ensures the key rotation hygiene**.
 
 -----------------------------------------
 
-## ✅Get-AccessKeyAgeReport
+## ✅Get-AccessKeyAgeReport : Detects the IAM User Access Keys that violate AWS key rotation policy. 
+
+
+AWS recommends rotating access keys regularly (e.g., every 90 days) to minimize impact if they are compromised. Since AWS IAM access keys must be managed manually because AWS does not provide a native "auto-rotate" button for them, a need for auditing key rotational hygiene will help us better enforce the security best practices.
 
 This functionality maintains the access key rotation hygiene by detecting the access keys that violate the Key Rotation Policies.
-It tells us how long since the key was rotated.
+It tells us how long since the key was rotated. 
+
+This function fetches data from AWS using the IAM Credential Report.
 
 My initial plan was to get the creation date of the access keys but later i understood that AWS does not give the creation date but only the last rotated date. Also AWS Security Guidance is now rotation based, rather than creation based.
+
