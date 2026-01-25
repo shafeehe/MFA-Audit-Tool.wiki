@@ -22,7 +22,7 @@ My initial plan was to get the creation date of the access keys but later i unde
 
 NEXT TO DO AFTER UPL 25/01/26(Sunday):
 
-- 1. Build script for Root Account MFA Check
+- 1. Build script for Root Account security Check
 - 2. Add the additional features (B. and C.) to GET-AccessKeyAgeReport
 - 3. ensure GaurdRail and HELP documentation are added to all 4 features
 - 4. Implement reporting function
