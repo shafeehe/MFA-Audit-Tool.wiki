@@ -1,3 +1,7 @@
+> ## AWS Best Security Practices
+
+- AWS best practices for inactive IAM users involve proactively identifying and removing unused credentials to minimize security risks. Key actions include disabling access keys and console passwords unused for 45–90 days, auditing using the "Last activity" column in the IAM console, and automating cleanup via AWS Lambda or [IAM Access Analyzer](https://aws.amazon.com/blogs/security/iam-access-analyzer-simplifies-inspection-of-unused-access-in-your-organization/).
+______________________________________________________
 <html>
 <body>
 <!--StartFragment--><h2 data-start="2627" data-end="2638">Overview</h2>
