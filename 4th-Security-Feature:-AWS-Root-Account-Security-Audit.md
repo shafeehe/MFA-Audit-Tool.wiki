@@ -1,21 +1,22 @@
-*** Cmdlet: Get-RootAccountSecurity**
+* ###  **✅Cmdlet: Get-RootAccountSecurity**
 
 Audits the AWS Root Account for critical security risks using the IAM-Credentials-Report
 
-Checks performed:
 
-Root MFA status
+### Checks performed:
 
-Presence of active root access keys
+* Root MFA status
 
-Recent root console login activity
+* Presence of active root access keys
 
-Overall root account risk classification
+* Recent root console login activity
 
-Risk levels returned:
+* Overall root account risk classification
 
-LOW – No security issues detected
+### Risk levels returned:
 
-HIGH – Risky root usage detected (e.g., recent console login)
+* LOW – No security issues detected
 
-CRITICAL – Severe misconfiguration (e.g., MFA disabled or active access keys)
+* HIGH – Risky root usage detected (e.g., recent console login)
+
+* CRITICAL – Severe misconfiguration (e.g., MFA disabled or active access keys)
