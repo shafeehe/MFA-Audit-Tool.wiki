@@ -18,7 +18,7 @@ It tells us how long since the key was rotated.
 This function fetches data from AWS using the IAM Credential Report.
 
 My initial plan was to get the creation date of the access keys but later i understood that AWS does not give the creation date but only the last rotated date. Also AWS Security Guidance is now rotation based, rather than creation based.
----
+______________________________________________________________________________________________
 
 NEXT TO DO AFTER UPL 25/01/26(Sunday):
 
@@ -29,5 +29,22 @@ NEXT TO DO AFTER UPL 25/01/26(Sunday):
 - 5. A overall security report maybe an HTML Report
 - 6. Package it into .nupkg and convert to an professionaly installable audit tool
 - 7. Explore the possiblities of expanding from audit to include small security actionS?
+_______________________________________________________________________________________________
 
+PROGRESS UPDATE of 3rd feature (Get-AccessKeyAgeReport)
+--------------------------------------------------------
+
+I came to notice the output (returning objects) has become unreadable as it return many objects per each user. This will affect the output readability at scale. Hence Don’t report everything & Report only risks (or give a summary).
+
+Rewriting the function cleanly from scratch with: 
+✅ Key rotation age check (existing)
+✅ Multiple active keys (B)
+✅ Console + keys (C)
+✅ Never-used keys (D)
+✅ Only risky output (professional behavior)
+✅ Clean findings + risk escalation
+
+<img width="914" height="569" alt="image" src="https://github.com/user-attachments/assets/cfd10540-ffa8-427a-9c51-821a5484f764" />
+
+---
 
