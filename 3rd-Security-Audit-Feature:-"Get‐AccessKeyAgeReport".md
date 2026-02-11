@@ -34,7 +34,7 @@ ________________________________________________________________________________
 PROGRESS UPDATE of 3rd feature (Get-AccessKeyAgeReport)
 --------------------------------------------------------
 
-I came to notice the output (returning objects) has become unreadable as it return many objects per each user. This will affect the output readability at scale. Hence Don’t report everything & Report only risks (or give a summary).
+I came to notice the output (returning objects) has become bulkier as it return many objects per each user. This will affect the output readability at scale. Hence Don’t report everything & Report only risks (or give a summary).
 
 Rewriting the function cleanly from scratch with: 
 ✅ Key rotation age check (existing)
@@ -46,5 +46,6 @@ Rewriting the function cleanly from scratch with:
 
 <img width="914" height="569" alt="image" src="https://github.com/user-attachments/assets/cfd10540-ffa8-427a-9c51-821a5484f764" />
 
----
+----
+
 
