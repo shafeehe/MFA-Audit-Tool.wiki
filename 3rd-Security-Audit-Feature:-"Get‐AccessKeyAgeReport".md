@@ -82,9 +82,6 @@ _______________________________________
 ________________________________________
 
 <img width="1083" height="566" alt="image" src="https://github.com/user-attachments/assets/dd8f024e-cf50-42e8-b1a7-c7a6ef45b982" />
-________________________________________
-
-<img width="1083" height="566" alt="image" src="https://github.com/user-attachments/assets/924426b8-be28-4599-817e-ec91d1782228" />
 
 ________________________________________
 
