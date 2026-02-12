@@ -23,5 +23,9 @@ Architecture
 
 ___________________________________________________
 
+<img width="692" height="446" alt="image" src="https://github.com/user-attachments/assets/9f700998-7c24-4e38-9dd9-b86b9738f8f8" />
+
+___________________________________________________
+
 
 
