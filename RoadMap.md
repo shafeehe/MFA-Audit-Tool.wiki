@@ -8,3 +8,13 @@ NEXT TO DO AFTER UPL 25/01/26(Sunday):
 - 6. Package it into .nupkg and convert to an professionaly installable audit tool
 - 7. Explore the possiblities of expanding from audit to include small security actionS?
 _______________________________________________________________________________________________
+
+Future Action Plans
+----------------
+
+<img width="861" height="823" alt="image" src="https://github.com/user-attachments/assets/dba80bc7-e252-4d91-b319-01d15e93d580" />
+---
+
+---
+
+<img width="715" height="535" alt="image" src="https://github.com/user-attachments/assets/78c3a571-2148-48c6-a66d-1b52f309b3d2" />
