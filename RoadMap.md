@@ -21,3 +21,9 @@ Future Action Plans
 ---
 
 <img width="715" height="535" alt="image" src="https://github.com/user-attachments/assets/78c3a571-2148-48c6-a66d-1b52f309b3d2" />
+
+________________________________
+
+- Creating a Git Tag:
+  - "git tag -a v1.0.0 -m "IAMSecurityAudit v1.0.0 - Core Security Engine Release" "
+  - git push origin v1.0.0
