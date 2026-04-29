@@ -191,7 +191,7 @@ and should not be executed using Administrator or Root credentials.*
 Run these commands in PowerShell:
 
 - "cd $env:USERPROFILE\Documents\WindowsPowerShell\Modules"
-- "git clone https://github.com/<your-username>/MFA-Audit-Tool.git MFAAudit"
+- "git clone https://github.com/<your-username>/IAM-Security-Audit-Tool.git MFAAudit"
 
 
 
@@ -205,7 +205,7 @@ PowerShell will also auto-load your MFA-Audit-Module in future sessions.
 ### Option 2 — Manual Install (without Git)
 
 - Download the repo as ZIP from GitHub and extract it to:
-  - "Documents\WindowsPowerShell\Modules\MFAAudit"
+  - "C:\Documents\WindowsPowerShell\Modules\MFAAudit"
 
 ___________________________________________________________________________________________
 
